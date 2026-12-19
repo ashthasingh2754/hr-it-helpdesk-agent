@@ -1,0 +1,42 @@
+# Backend and API
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+python-dotenv
+
+# AI Agent and RAG
+langchain
+langgraph
+langchain-community
+langchain-chroma
+langchain-ollama
+chromadb
+sentence-transformers
+
+# Database
+sqlalchemy
+psycopg[binary]
+
+# MCP Server
+mcp>=1.9,<2
+
+# Frontend
+streamlit
+requests
+
+# Guardrails and validation
+presidio-analyzer
+presidio-anonymizer
+
+# Testing
+pytest
+httpx
+
+# Hugging Face embeddings
+langchain-huggingface
+
+# Voice input and output
+faster-whisper
+av>=11,<19
+piper-tts

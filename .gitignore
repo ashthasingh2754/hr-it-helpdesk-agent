@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+temp/
+tmp/
+
+# Audio uploads
+uploads/
+audio_cache/
+
+# Vector database
+chroma_db/
+
+# Downloaded AI voice models
+voice_models/
+*.onnx
